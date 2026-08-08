@@ -1,0 +1,16 @@
+.env
+.env.local
+.env.production
+scripts/render-dashboard.env
+backend/.venv/
+backend/reroute.db
+backend/reroute.db-shm
+backend/reroute.db-wal
+backend/celerybeat-schedule
+backend/celerybeat-schedule.*
+backend/**/__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+frontend/.next/
+frontend/node_modules/
